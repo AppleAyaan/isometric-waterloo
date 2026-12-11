@@ -5,7 +5,7 @@ It follows the isometric.nyc approach, using only free and open tools.
 
 **Live map: https://appleayaan.github.io/isometric-waterloo/**
 
-[![Isometric Waterloo: the painted campus map with live buses and the ION](docs/screenshot.jpg)](https://appleayaan.github.io/isometric-waterloo/)
+[![Isometric Waterloo: panning the painted campus map with live buses and the ION, switching to night, and opening a building card](docs/demo.gif)](https://appleayaan.github.io/isometric-waterloo/)
 
 ```
 OpenStreetMap ──► scene.json ──► three.js isometric render ──► Colab (SDXL + ControlNet + pixel-art LoRA, infill) ──► map.png ──► viewer
